@@ -1,8 +1,9 @@
-package structural.commposite.naive;
+package structural.composite.best;
+
+
 
 public class FileSystem {
     public static void main(String[] args) {
-
         File file1 = new File("readme.txt", 5);
         File file2 = new File("photo.jpg", 1500);
         File file3 = new File("data.csv", 300);

@@ -1,8 +1,7 @@
-package structural.commposite.naive;
+package structural.composite.naive;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
 
 public class Folder {
     private String name;

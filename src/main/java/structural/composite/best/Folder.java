@@ -1,4 +1,4 @@
-package structural.commposite.best;
+package structural.composite.best;
 
 import java.util.ArrayList;
 import java.util.List;

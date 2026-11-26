@@ -1,4 +1,4 @@
-package structural.commposite.naive;
+package structural.composite.naive;
 
 public class File {
     private String name;

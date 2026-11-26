@@ -1,4 +1,4 @@
-package structural.commposite.best;
+package structural.composite.best;
 
 public interface FileSystemItem {
     int getSize();
